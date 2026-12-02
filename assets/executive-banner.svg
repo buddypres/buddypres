@@ -1,19 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
-  <title id="title">Santosh Sharma — Technology Entrepreneur and AI Architect</title>
-  <desc id="desc">Executive navy and gold profile banner with abstract connected network geometry.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081522"/><stop offset=".55" stop-color="#142B40"/><stop offset="1" stop-color="#203B50"/></linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C59A48"/><stop offset="1" stop-color="#F0D69A"/></linearGradient>
-    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#B9C7D5" stroke-opacity=".08" stroke-width="1"/></pattern>
-  </defs>
-  <rect width="1600" height="420" fill="url(#bg)"/><rect width="1600" height="420" fill="url(#grid)"/>
-  <circle cx="1320" cy="200" r="245" fill="none" stroke="#D9B66B" stroke-opacity=".12" stroke-width="1.5"/><circle cx="1320" cy="200" r="185" fill="none" stroke="#D9B66B" stroke-opacity=".18" stroke-width="1.5"/><circle cx="1320" cy="200" r="125" fill="none" stroke="#D9B66B" stroke-opacity=".22" stroke-width="1.5"/>
-  <g stroke="#D9B66B" stroke-opacity=".45" stroke-width="2" fill="none"><path d="M1120 100L1230 165L1365 95L1480 180L1395 300L1250 275L1120 100"/><path d="M1230 165L1250 275M1365 95L1395 300M1230 165L1480 180"/></g>
-  <g fill="#E8C77E"><circle cx="1120" cy="100" r="6"/><circle cx="1230" cy="165" r="7"/><circle cx="1365" cy="95" r="6"/><circle cx="1480" cy="180" r="7"/><circle cx="1395" cy="300" r="6"/><circle cx="1250" cy="275" r="6"/></g>
-  <path d="M90 82V338" stroke="url(#gold)" stroke-width="5"/>
-  <text x="130" y="145" fill="#E8C77E" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="6">TECHNOLOGY · AI · DIGITAL INNOVATION</text>
-  <text x="126" y="225" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="1">SANTOSH SHARMA</text>
-  <text x="130" y="278" fill="#E8C77E" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="600" letter-spacing="3">TECHNOLOGY ENTREPRENEUR &amp; AI ARCHITECT</text>
-  <text x="130" y="325" fill="#D2DCE5" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="1.2">Intelligent automation / Software systems / Digital growth</text>
-  <text x="1450" y="382" fill="#D2B36F" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" letter-spacing="3">BUDDYPRES</text>
+<title id="title">Santosh Sharma | AI, Software and Digital Growth</title>
+<desc id="desc">Minimal graphite and electric cyan technology portfolio banner.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090D14"/><stop offset="1" stop-color="#171F2B"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#42E8D4"/><stop offset="1" stop-color="#5AA8FF"/></linearGradient>
+  <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#A8BED0" opacity=".17"/></pattern>
+</defs>
+<rect width="1600" height="420" fill="url(#bg)"/><rect width="1600" height="420" fill="url(#dots)"/>
+<path d="M0 350H1600" stroke="#6C8498" stroke-opacity=".2"/>
+<g transform="translate(1110 45)" fill="none" stroke="url(#cyan)" stroke-width="2">
+ <path d="M20 155L150 45L285 120L400 20M20 155L125 290L285 220L400 20M150 45L285 220M285 120L420 300"/>
+ <circle cx="20" cy="155" r="8" fill="#42E8D4" stroke="none"/><circle cx="150" cy="45" r="8" fill="#42E8D4" stroke="none"/><circle cx="285" cy="120" r="8" fill="#5AA8FF" stroke="none"/><circle cx="400" cy="20" r="8" fill="#5AA8FF" stroke="none"/><circle cx="125" cy="290" r="8" fill="#42E8D4" stroke="none"/><circle cx="285" cy="220" r="8" fill="#5AA8FF" stroke="none"/><circle cx="420" cy="300" r="8" fill="#42E8D4" stroke="none"/>
+</g>
+<rect x="100" y="88" width="5" height="244" rx="2.5" fill="url(#cyan)"/>
+<text x="140" y="132" fill="#63E6D7" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="5">INDEPENDENT BUILDER / TECHNOLOGY ENTREPRENEUR</text>
+<text x="136" y="220" fill="#F5F8FC" font-family="Arial,Helvetica,sans-serif" font-size="72" font-weight="700" letter-spacing="-1">SANTOSH SHARMA</text>
+<text x="140" y="275" fill="#B8C7D8" font-family="Arial,Helvetica,sans-serif" font-size="27" letter-spacing="1">AI SYSTEMS · SOFTWARE · DIGITAL GROWTH</text>
+<text x="140" y="322" fill="#7E91A5" font-family="Arial,Helvetica,sans-serif" font-size="19">Designing useful technology. Building systems that do real work.</text>
+<text x="1450" y="382" fill="#63E6D7" font-family="Arial,Helvetica,sans-serif" font-size="14" text-anchor="end" letter-spacing="4">BUDDYPRES / 01</text>
 </svg>
