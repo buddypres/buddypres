@@ -1,158 +1,237 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/buddypres/buddypres/main/assets/executive-banner.svg" width="100%" alt="Santosh Sharma — AI Systems, Software and Digital Growth" />
-
-<br/>
-
-# SANTOSH SHARMA
-
-### TECHNOLOGY ENTREPRENEUR · AI SYSTEMS BUILDER · DIGITAL GROWTH STRATEGIST
-
-Building practical technology across **AI · Automation · Software · Search Growth**
-
-[![Website](https://img.shields.io/badge/Nathan_Web_Solution-0B1220?style=for-the-badge&logo=googlechrome&logoColor=58E6D5)](https://nathanwebsolution.in)
-[![GitHub](https://img.shields.io/badge/GitHub-buddypres-0B1220?style=for-the-badge&logo=github&logoColor=58E6D5)](https://github.com/buddypres)
+<img src="https://raw.githubusercontent.com/buddypres/buddypres/main/assets/executive-banner.svg" width="100%" alt="Santosh Sharma — AI, Software and Digital Growth"/>
 
 </div>
 
+<table>
+<tr>
+<td width="28%" align="center" valign="top">
+
+<img src="https://avatars.githubusercontent.com/u/33212514?v=4" width="190" alt="Santosh Sharma GitHub avatar"/>
+
+### SANTOSH SHARMA
+
+**Technology Entrepreneur**
+
+AI Systems · Digital Growth
+
+[![Follow](https://img.shields.io/github/followers/buddypres?label=Follow&style=social)](https://github.com/buddypres)
+
+[Website](https://nathanwebsolution.in)
+
+</td>
+<td width="72%" valign="top">
+
+### HELLO, I'M SANTOSH 👋
+
+I build practical technology at the intersection of **AI agents, automation, software and search growth**.
+
+Digital technology professional with **15+ years of experience** in digital marketing and search. Today, I combine that foundation with AI-powered workflows, specialist agents and web products.
+
+**CURRENT FOCUS**
+
+- AI agent systems and intelligent automation
+- SEO · Local SEO · AEO · GEO
+- Web development and digital products
+- Workflow engineering and technical operations
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ EXPERTISE
+
+![AI](https://img.shields.io/badge/AI%20%26%20Agents-101820?style=flat-square&logo=openai&logoColor=58E6D5)
+![Automation](https://img.shields.io/badge/Automation-101820?style=flat-square&logo= zapier&logoColor=58E6D5)
+![SEO](https://img.shields.io/badge/SEO%20%2F%20AEO%20%2F%20GEO-101820?style=flat-square&logo=google&logoColor=58E6D5)
+![Web](https://img.shields.io/badge/Web%20Engineering-101820?style=flat-square&logo=react&logoColor=58E6D5)
+
+Multi-agent workflows · Search visibility · Web applications · APIs · Linux deployment
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ EXPERIENCE & FOCUS
+
+![15+ years](https://img.shields.io/badge/15%2B%20Years-Digital%20Experience-101820?style=flat-square&labelColor=101820&color=163A42)
+![Builder](https://img.shields.io/badge/Builder-Technology%20%26%20AI-101820?style=flat-square&labelColor=101820&color=163A42)
+
+**Building now**
+
+- Practical AI agents
+- Human-supervised automation
+- Search and content systems
+- Maintainable digital products
+
+</td>
+</tr>
+</table>
+
 ---
 
-## 01 / ABOUT
+## ⌘ FEATURED REPOSITORIES
 
-I’m **Santosh Sharma**, a digital technology professional with 15+ years of experience in digital marketing and search growth. My current work brings that experience together with AI-powered workflows, specialist agents, automation and software projects.
+<table>
+<tr>
+<td width="50%">
+<a href="https://github.com/buddypres/growthpilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=buddypres&repo=growthpilot&theme=github_dark&hide_border=true" width="100%" alt="GrowthPilot repository card"/></a>
+</td>
+<td width="50%">
+<a href="https://github.com/buddypres/Laruta"><img src="https://github-readme-stats.vercel.app/api/pin/?username=buddypres&repo=Laruta&theme=github_dark&hide_border=true" width="100%" alt="Laruta repository card"/></a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<a href="https://github.com/buddypres/canadaprescription"><img src="https://github-readme-stats.vercel.app/api/pin/?username=buddypres&repo=canadaprescription&theme=github_dark&hide_border=true" width="100%" alt="CanadaPrescription repository card"/></a>
+</td>
+<td width="50%">
+<a href="https://github.com/buddypres/Indian-FnO-ProBot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=buddypres&repo=Indian-FnO-ProBot&theme=github_dark&hide_border=true" width="100%" alt="Indian FnO ProBot repository card"/></a>
+</td>
+</tr>
+</table>
 
-I’m interested in technology that moves beyond demos: systems that solve real problems, support repeatable processes and can be improved over time.
+---
 
-## 02 / EXPERTISE
+## ◈ WEBSITE PORTFOLIO
 
-| DOMAIN | AREAS OF WORK |
+A selection of websites and digital properties associated with my work. Use the links to explore each project.
+
+<details open>
+<summary><strong>AI COMPANION & AI DISCOVERY · 6 WEBSITES</strong></summary>
+
+| WEBSITE | WEBSITE |
 |:--|:--|
-| **AI & Agent Systems** | Multi-agent workflows, orchestration, tool integration, practical AI applications |
-| **Automation** | Research workflows, operations, repeatable business processes |
-| **Search & Growth** | SEO, Local SEO, AEO, GEO, content strategy, online visibility |
-| **Web Engineering** | Websites, application interfaces, APIs, frontend/backend integration |
-| **Technical Operations** | Linux, VPS environments, deployment, developer tooling |
+| [topaigirlfriend.co.uk](https://topaigirlfriend.co.uk/) | [bestaicompanion.co.uk](https://bestaicompanion.co.uk/) |
+| [freeaicompanion.co.uk](https://freeaicompanion.co.uk/) | [mybestaigf.com](https://mybestaigf.com/) |
+| [youraigirlfriend.co.uk](https://youraigirlfriend.co.uk/) | [yourbestaigf.com](https://yourbestaigf.com/) |
 
-## 03 / SELECTED BUILDS
+</details>
 
-| PROJECT | OVERVIEW |
+<details open>
+<summary><strong>AI, SEO & DIGITAL MARKETING · 6 WEBSITES</strong></summary>
+
+| WEBSITE | WEBSITE |
 |:--|:--|
-| [**GrowthPilot**](https://github.com/buddypres/growthpilot) | AI-assisted SEO, AEO and GEO agency workflow system with specialist agents, skills and client workspaces. |
-| [**Laruta**](https://github.com/buddypres/Laruta) | Digital learning and practical-experience platform project. |
-| [**CanadaPrescription**](https://github.com/buddypres/canadaprescription) | Web platform project focused on application and commerce workflows. |
-| [**Indian-FnO-ProBot**](https://github.com/buddypres/Indian-FnO-ProBot) | India-focused futures and options trading-bot project. |
+| [genericmedusa.com](https://genericmedusa.com/) | [promptraise.com](https://promptraise.com/) |
+| [aeogeomarketing.com](https://aeogeomarketing.com/) | [aeogeoauthority.com](https://aeogeoauthority.com/) |
+| [seoservicestime.com](https://www.seoservicestime.com/) | [nathanwebsolution.in](https://nathanwebsolution.in/) |
 
-## 04 / WEBSITE PORTFOLIO
+</details>
 
-A selection of websites and digital properties associated with my work. The collection is organised by category and designed to grow as more projects are added.
-
-### AI COMPANION & AI DISCOVERY
-
-| WEBSITE | WEBSITE | WEBSITE |
-|:--|:--|:--|
-| [topaigirlfriend.co.uk](https://topaigirlfriend.co.uk/) | [bestaicompanion.co.uk](https://bestaicompanion.co.uk/) | [freeaicompanion.co.uk](https://freeaicompanion.co.uk/) |
-| [mybestaigf.com](https://mybestaigf.com/) | [youraigirlfriend.co.uk](https://youraigirlfriend.co.uk/) | [yourbestaigf.com](https://yourbestaigf.com/) |
-
-### AI, SEO & DIGITAL MARKETING
-
-| WEBSITE | WEBSITE | WEBSITE |
-|:--|:--|:--|
-| [genericmedusa.com](https://genericmedusa.com/) | [promptraise.com](https://promptraise.com/) | [aeogeomarketing.com](https://aeogeomarketing.com/) |
-| [aeogeoauthority.com](https://aeogeoauthority.com/) | [seoservicestime.com](https://www.seoservicestime.com/) | [nathanwebsolution.in](https://nathanwebsolution.in/) |
-
-### EDUCATION & WEB DEVELOPMENT
+<details open>
+<summary><strong>EDUCATION & WEB DEVELOPMENT · 2 WEBSITES</strong></summary>
 
 | WEBSITE | WEBSITE |
 |:--|:--|
 | [larutainternational.com](https://www.larutainternational.com/) | [wasatchwebsites.net](https://wasatchwebsites.net/) |
 
-### NICHE & PRODUCT WEBSITES
+</details>
 
-| WEBSITE | WEBSITE | WEBSITE |
-|:--|:--|:--|
-| [bestportablecarvacuum.com](https://bestportablecarvacuum.com/) | [bestsleepearbud.com](https://bestsleepearbud.com/) | [bloodpressurewatches.com](https://bloodpressurewatches.com/) |
-| [opticlabsau.com](https://opticlabsau.com/) | [mushroomoneup.com](https://mushroomoneup.com/) | [onlinegambling.net.nz](https://onlinegambling.net.nz/) |
+<details open>
+<summary><strong>NICHE & PRODUCT WEBSITES · 6 WEBSITES</strong></summary>
 
-> **Portfolio note:** These are presented as website and digital-property examples, not as client testimonials. Individual project roles, outcomes and client endorsements can be added when verified.
-
-## 05 / CLIENT TESTIMONIALS
-
-*This section is reserved for verified feedback from clients and collaborators. Add a real quote only with permission.*
-
-<details>
-<summary><strong>＋ Add a client testimonial</strong></summary>
-
-**Client name / company:**  
-[Add name]
-
-**Feedback:**  
-[Paste the client's approved testimonial here.]
-
-**Service / project:**  
-[SEO / AEO / GEO / Web Development / AI Automation / Other]
-
-**Website:**  
-[https://example.com](https://example.com)
-
-**Permission to publish:** Confirmed
+| WEBSITE | WEBSITE |
+|:--|:--|
+| [bestportablecarvacuum.com](https://bestportablecarvacuum.com/) | [bestsleepearbud.com](https://bestsleepearbud.com/) |
+| [bloodpressurewatches.com](https://bloodpressurewatches.com/) | [opticlabsau.com](https://opticlabsau.com/) |
+| [mushroomoneup.com](https://mushroomoneup.com/) | [onlinegambling.net.nz](https://onlinegambling.net.nz/) |
 
 </details>
 
-## 06 / TECHNOLOGY STACK
+> Portfolio listings are website examples, not claims of client endorsement. Add project roles, results and case studies when you have verified details to share.
+
+---
+
+## ◈ CLIENT TESTIMONIALS
+
+<table>
+<tr>
+<td width="100%" valign="top">
+
+**CLIENT FEEDBACK / 01**
+
+> “Add an approved client testimonial here. Keep the client's original wording.”
+
+**Client name** · Company  
+Service: SEO / AEO / GEO / Web Development / AI Automation  
+[Client website](https://example.com)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>＋ TESTIMONIAL ENTRY TEMPLATE — COPY TO ADD ANOTHER</strong></summary>
+
+```markdown
+### CLIENT FEEDBACK / 02
+
+> "Paste the client's approved feedback here."
+
+**Client name** · Company  
+Service: Your service  
+Website: https://clientwebsite.com
+```
+
+</details>
+
+---
+
+## ◈ TECHNOLOGY TOOLKIT
 
 <div align="center">
 
-[![Stack](https://skillicons.dev/icons?i=python,js,ts,php,react,nodejs,html,css,tailwind,fastapi,linux,bash,git,github,docker,mysql,postgres&perline=9)](https://skillicons.dev)
-
-</div>
-
-## 07 / WHAT I’M BUILDING NEXT
-
-- AI agents that complete useful, well-defined tasks.
-- Automation with transparent workflows and human approval.
-- Search and content systems for traditional and AI-powered discovery.
-- Maintainable web products and business software.
-- Scalable digital properties supported by measurable strategy.
-
-## 08 / GITHUB ACTIVITY
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=buddypres&show_icons=true&hide_border=true&bg_color=0B1220&title_color=58E6D5&text_color=C8D4E3&icon_color=58E6D5&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=buddypres&layout=compact&hide_border=true&bg_color=0B1220&title_color=58E6D5&text_color=C8D4E3&langs_count=8" alt="Most used languages" />
-
-</div>
-
-## 09 / CONTACT
-
-<div align="center">
-
-**Have a project involving AI, automation, search growth or web technology?**
-
-[![Nathan Web Solution](https://img.shields.io/badge/WEBSITE-0B1220?style=for-the-badge&logo=googlechrome&logoColor=58E6D5)](https://nathanwebsolution.in)
-[![GitHub](https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=58E6D5)](https://github.com/buddypres)
-
-<sub>BUILD USEFUL THINGS · AUTOMATE WITH PURPOSE · KEEP IMPROVING</sub>
+[![Tech stack](https://skillicons.dev/icons?i=python,js,ts,php,react,nodejs,html,css,tailwind,fastapi,linux,bash,git,github,docker,mysql,postgres&perline=9)](https://skillicons.dev)
 
 </div>
 
 ---
 
-## 10 / ADD MORE WEBSITES
+## ◈ GITHUB INSIGHTS
 
-To add another website, copy this row into the appropriate category above and replace the example details:
+<div align="center">
 
-```markdown
-| [yourdomain.com](https://yourdomain.com/) | [anotherdomain.com](https://anotherdomain.com/) |
-```
+<img src="https://github-readme-stats.vercel.app/api?username=buddypres&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58E6D5&text_color=C9D1D9&icon_color=58E6D5&rank_icon=github" height="165" alt="GitHub profile statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=buddypres&layout=compact&hide_border=true&bg_color=0D1117&title_color=58E6D5&text_color=C9D1D9&langs_count=6" height="165" alt="Top languages"/>
 
-To add a new category, copy this section:
+<br/>
 
-```markdown
-### YOUR NEW CATEGORY
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=buddypres&bg_color=0D1117&color=58E6D5&line=58E6D5&point=FFFFFF&area=true&hide_border=true" width="98%" alt="GitHub contribution activity graph"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### LET'S BUILD SOMETHING USEFUL.
+
+AI Systems · Automation · Search Growth · Web Technology
+
+[![Website](https://img.shields.io/badge/VISIT_NATHAN_WEB_SOLUTION-101820?style=for-the-badge&logo=googlechrome&logoColor=58E6D5)](https://nathanwebsolution.in)
+[![GitHub](https://img.shields.io/badge/EXPLORE_GITHUB-101820?style=for-the-badge&logo=github&logoColor=58E6D5)](https://github.com/buddypres)
+
+<sub>BUILD USEFUL THINGS · AUTOMATE WITH PURPOSE · KEEP IMPROVING</sub>
+
+</div>
+
+<!--
+ADD MORE WEBSITES:
+Copy one row into the appropriate category:
+| [newdomain.com](https://newdomain.com/) | [anotherdomain.com](https://anotherdomain.com/) |
+
+ADD A NEW CATEGORY:
+<details open>
+<summary><strong>YOUR CATEGORY · 0 WEBSITES</strong></summary>
 
 | WEBSITE | WEBSITE |
 |:--|:--|
-| [yourdomain.com](https://yourdomain.com/) | [anotherdomain.com](https://anotherdomain.com/) |
-```
+| [newdomain.com](https://newdomain.com/) | [anotherdomain.com](https://anotherdomain.com/) |
 
+</details>
+-->
